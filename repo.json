@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "Author": "Midnight Secrets",
+    "Name": "Midnight Secrets Submarines — Ultimate Edition",
+    "Description": "Pick a submarine and plan a voyage for gil, EXP, items, or discoveries. Build the stop order on a live sea map and track your fleet and workshop materials.",
+    "InternalName": "MidnightSecretsSubmarines",
+    "AssemblyVersion": "1.7.4.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Punchline": "Submarine routes, live voyage maps, and workshop materials.",
+    "Tags": [
+      "submarine",
+      "workshop",
+      "fleet",
+      "housing"
+    ],
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/aq2387l-cmd/MidnightSecrets-Plugins",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/aq2387l-cmd/MidnightSecrets-Plugins/releases/download/MidnightSecretsSubmarines-stable-v1.7.4.0/MidnightSecretsSubmarines-1.7.4.0-win-x64.zip",
+    "DownloadLinkUpdate": "https://github.com/aq2387l-cmd/MidnightSecrets-Plugins/releases/download/MidnightSecretsSubmarines-stable-v1.7.4.0/MidnightSecretsSubmarines-1.7.4.0-win-x64.zip",
+    "Changelog": "## Midnight Secrets Submarines 1.7.4.0 (stable)\r\n\r\nFirst stable release through the Midnight Secrets Dalamud repository. Built and verified Midnight Secrets Submarines for Dalamud API 15.\r\n",
+    "LastUpdate": 1797085481
+  }
+]
