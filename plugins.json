@@ -1,0 +1,44 @@
+{
+  "MidnightSecretsSubmarines": {
+    "title": "Midnight Secrets Submarines",
+    "workspace": "..",
+    "build": "scripts/Build.ps1",
+    "project": "src/Midnight.Plugin/Midnight.Plugin.csproj",
+    "api": 15,
+    "requiredFiles": [
+      "Midnight.Core.dll", "Midnight.GameData.dll", "Microsoft.Data.Sqlite.dll", "SQLitePCLRaw.batteries_v2.dll",
+      "SQLitePCLRaw.core.dll", "SQLitePCLRaw.provider.e_sqlite3.dll", "runtimes/win-x64/native/e_sqlite3.dll",
+      "Data/knowledge-v1.json", "Data/SubmarineDrop.csv", "Data/SubmarineUnlock.csv", "licenses/LuminaSupplemental-GPL-3.0.txt",
+      "Assets/reference-skins/Layout.json", "Assets/reference-skins/abyssal-violet-skin.png", "Assets/reference-skins/abyssal-violet-preview.png",
+      "Assets/reference-skins/blush-coral-skin.png", "Assets/reference-skins/blush-coral-preview.png",
+      "Assets/reference-skins/blush-coral-midnight-skin.png", "Assets/reference-skins/blush-coral-midnight-preview.png",
+      "Assets/reference-skins/crimson-sovereign-skin.png", "Assets/reference-skins/crimson-sovereign-preview.png",
+      "Assets/reference-skins/emerald-nautilus-skin.png", "Assets/reference-skins/emerald-nautilus-preview.png",
+      "Assets/reference-skins/sapphire-command-skin.png", "Assets/reference-skins/sapphire-command-preview.png"
+    ]
+  },
+  "MidnightHousing": {
+    "title": "Midnight Secrets Housing",
+    "workspace": "../../Midnight Secrets Housing",
+    "build": "scripts/Build.ps1",
+    "project": "src/Housing.Plugin/Housing.Plugin.fsproj",
+    "api": 15,
+    "requiredFiles": [
+      "FSharp.Core.dll", "MidnightHousing.Core.dll", "Assets/estate-twilight.png", "Assets/estate-abyssal.png",
+      "Assets/estate-blush.png", "Assets/estate-crimson.png", "Assets/estate-emerald.png", "Assets/estate-sapphire.png",
+      "Assets/estate-porcelain.png", "Assets/estate-fuchsia.png", "Assets/lottery-letter.png"
+    ]
+  },
+  "MidnightSecretsTablet": {
+    "title": "Midnight Secrets Tablet",
+    "workspace": "../../Midnight Secrets Tablet",
+    "build": "build.ps1",
+    "project": "src/Tablet.Plugin/Tablet.Plugin.csproj",
+    "api": 15,
+    "requiredFiles": [
+      "MidnightSecrets.Tablet.Core.dll", "Tablet.Rendering.dll", "LICENSE", "ATTRIBUTION.md",
+      "assets/liquid-glass.png", "assets/midnight-glass.png", "assets/preview-map.svg",
+      "assets/icons/flagship-glass-160.png", "assets/icons/flagship-glass-64.png"
+    ]
+  }
+}

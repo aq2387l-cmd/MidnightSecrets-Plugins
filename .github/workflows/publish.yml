@@ -1,0 +1,38 @@
+name: Publish Dalamud release
+run-name: Publish release ${{ inputs.release_id }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_id:
+        description: GitHub release ID of the prepared draft
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: midnight-dalamud-repo
+  queue: max
+
+jobs:
+  publish:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: windows-2025
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Test release and feed rules
+        shell: pwsh
+        run: ./tests/Release.Tests.ps1
+      - name: Verify the draft and publish the repository entry
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MIDNIGHT_RELEASE_ID: ${{ inputs.release_id }}
+        run: ./scripts/PublishRelease.ps1 -ReleaseId $env:MIDNIGHT_RELEASE_ID
