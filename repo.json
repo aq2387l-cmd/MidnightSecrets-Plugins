@@ -22,5 +22,28 @@
     "DownloadLinkUpdate": "https://github.com/aq2387l-cmd/MidnightSecrets-Plugins/releases/download/MidnightSecretsSubmarines-stable-v1.7.4.0/MidnightSecretsSubmarines-1.7.4.0-win-x64.zip",
     "Changelog": "## Midnight Secrets Submarines 1.7.4.0 (stable)\r\n\r\nFirst stable release through the Midnight Secrets Dalamud repository. Built and verified Midnight Secrets Submarines for Dalamud API 15.\r\n",
     "LastUpdate": 1797085481
+  },
+  {
+    "Author": "Midnight Secrets",
+    "Name": "Midnight Secrets Tablet",
+    "Description": "Keep local tools, character information and available game services in a themed tablet workspace. Open it with /mstablet.",
+    "InternalName": "MidnightSecretsTablet",
+    "AssemblyVersion": "0.2.2.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Punchline": "An independent tablet workspace for Eorzea.",
+    "Tags": [
+      "tablet",
+      "utilities",
+      "inventory"
+    ],
+    "AcceptsFeedback": false,
+    "RepoUrl": "https://github.com/aq2387l-cmd/MidnightSecrets-Plugins",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/aq2387l-cmd/MidnightSecrets-Plugins/releases/download/MidnightSecretsTablet-stable-v0.2.2.0/MidnightSecretsTablet-0.2.2.0-win-x64.zip",
+    "DownloadLinkUpdate": "https://github.com/aq2387l-cmd/MidnightSecrets-Plugins/releases/download/MidnightSecretsTablet-stable-v0.2.2.0/MidnightSecretsTablet-0.2.2.0-win-x64.zip",
+    "Changelog": "## Midnight Secrets Tablet 0.2.2.0 (stable)\r\n\r\nFirst stable release through the Midnight Secrets Dalamud repository. Built and verified Midnight Secrets Tablet for Dalamud API 15.\r\n",
+    "LastUpdate": 1797085508
   }
 ]
