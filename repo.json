@@ -1,6 +1,29 @@
 [
   {
     "Author": "Midnight Secrets",
+    "Name": "Midnight Secrets Housing",
+    "Description": "Housing tracker with a ward atlas, plot history, watchlists, lottery deadlines, navigation, and original AI-generated estate art.",
+    "InternalName": "MidnightHousing",
+    "AssemblyVersion": "2.2.1.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Punchline": "Find, follow, and compare FFXIV housing plots.",
+    "Tags": [
+      "Housing",
+      "Lottery",
+      "Maps"
+    ],
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/aq2387l-cmd/MidnightSecrets-Plugins",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/aq2387l-cmd/MidnightSecrets-Plugins/releases/download/MidnightHousing-stable-v2.2.1.0/MidnightHousing-2.2.1.0-win-x64.zip",
+    "DownloadLinkUpdate": "https://github.com/aq2387l-cmd/MidnightSecrets-Plugins/releases/download/MidnightHousing-stable-v2.2.1.0/MidnightHousing-2.2.1.0-win-x64.zip",
+    "Changelog": "## Midnight Secrets Housing 2.2.1.0 (stable)\r\n\r\nFirst stable release through the Midnight Secrets Dalamud repository. Built and verified Midnight Secrets Housing for Dalamud API 15.\r\n",
+    "LastUpdate": 1797085537
+  },
+  {
+    "Author": "Midnight Secrets",
     "Name": "Midnight Secrets Submarines — Ultimate Edition",
     "Description": "Pick a submarine and plan a voyage for gil, EXP, items, or discoveries. Build the stop order on a live sea map and track your fleet and workshop materials.",
     "InternalName": "MidnightSecretsSubmarines",
